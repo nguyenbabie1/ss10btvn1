@@ -1,0 +1,94 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-26T15:49:48.447+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] c.e.ss10btvn1.Ss10btvn1Application       : Starting Ss10btvn1Application using Java 17.0.19 with PID 19592 (D:\ss10btvn\ss10btvn1\build\classes\java\main started by HCLaptop.com in D:\ss10btvn\ss10btvn1)
+2026-05-26T15:49:48.477+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] c.e.ss10btvn1.Ss10btvn1Application       : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T15:49:48.826+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-26T15:49:48.827+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-26T15:49:51.885+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26T15:49:52.113+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 193 ms. Found 1 JPA repository interface.
+2026-05-26T15:49:55.182+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-26T15:49:55.244+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T15:49:55.245+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T15:49:55.452+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6619 ms
+2026-05-26T15:49:56.233+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-26T15:49:56.502+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-26T15:49:59.754+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26T15:49:59.979+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T15:50:02.108+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@34dfe3b7
+2026-05-26T15:50:02.118+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T15:50:02.422+07:00  WARN 19592 --- [ss10btvn1] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26T15:50:02.556+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss10btvn1_db?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: ss10btvn1_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-26T15:50:07.932+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26T15:50:08.228+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T15:50:08.669+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-26T15:50:11.137+07:00  WARN 19592 --- [ss10btvn1] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T15:50:15.304+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-26T15:50:15.372+07:00  INFO 19592 --- [ss10btvn1] [  restartedMain] c.e.ss10btvn1.Ss10btvn1Application       : Started Ss10btvn1Application in 31.992 seconds (process running for 36.574)
+2026-05-26T15:50:49.307+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-26T15:50:49.308+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-26T15:50:49.314+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-05-26T15:50:49.883+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-1] c.e.ss10btvn1.controller.CartController  : Received add to cart request userId=U01, productId=P123, quantity=2
+2026-05-26T15:50:49.906+07:00  WARN 19592 --- [ss10btvn1] [nio-8080-exec-3] c.e.s.exception.GlobalExceptionHandler   : Validation failed field=productId, rejectedValue=, message=productId must not be blank
+2026-05-26T15:50:49.906+07:00  WARN 19592 --- [ss10btvn1] [nio-8080-exec-3] c.e.s.exception.GlobalExceptionHandler   : Validation failed field=quantity, rejectedValue=0, message=quantity must be greater than 0
+2026-05-26T15:50:49.907+07:00  WARN 19592 --- [ss10btvn1] [nio-8080-exec-3] c.e.s.exception.GlobalExceptionHandler   : Validation failed errors=[productId: productId must not be blank, quantity: quantity must be greater than 0]
+2026-05-26T15:50:50.111+07:00  WARN 19592 --- [ss10btvn1] [nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.example.ss10btvn1.entity.CartItem> com.example.ss10btvn1.controller.CartController.addToCart(com.example.ss10btvn1.dto.AddCartItemRequest) with 2 errors: [Field error in object 'addCartItemRequest' on field 'productId': rejected value []; codes [NotBlank.addCartItemRequest.productId,NotBlank.productId,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [addCartItemRequest.productId,productId]; arguments []; default message [productId]]; default message [productId must not be blank]] [Field error in object 'addCartItemRequest' on field 'quantity': rejected value [0]; codes [Min.addCartItemRequest.quantity,Min.quantity,Min.java.lang.Integer,Min]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [addCartItemRequest.quantity,quantity]; arguments []; default message [quantity],1]; default message [quantity must be greater than 0]] ]
+Hibernate: 
+    select
+        ci1_0.id,
+        ci1_0.product_id,
+        ci1_0.quantity,
+        ci1_0.user_id 
+    from
+        cart_items ci1_0 
+    where
+        ci1_0.user_id=? 
+        and ci1_0.product_id=?
+Hibernate: 
+    insert 
+    into
+        cart_items
+        (product_id, quantity, user_id) 
+    values
+        (?, ?, ?)
+2026-05-26T15:50:52.015+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-1] c.e.ss10btvn1.service.CartItemService    : Created new cart item from add request cartItemId=1, userId=U01, productId=P123, quantity=2
+2026-05-26T15:50:52.050+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-1] c.e.ss10btvn1.controller.CartController  : Add to cart processed successfully cartItemId=1, userId=U01, productId=P123, quantity=2
+2026-05-26T15:51:04.384+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-5] c.e.ss10btvn1.controller.CartController  : Received get cart request userId=U01
+Hibernate: 
+    select
+        ci1_0.id,
+        ci1_0.product_id,
+        ci1_0.quantity,
+        ci1_0.user_id 
+    from
+        cart_items ci1_0 
+    where
+        ci1_0.user_id=?
+2026-05-26T15:51:04.450+07:00  INFO 19592 --- [ss10btvn1] [nio-8080-exec-5] c.e.ss10btvn1.controller.CartController  : Get cart processed successfully userId=U01, itemCount=1
+
+> Task :bootRun FAILED
+4 actionable tasks: 2 executed, 2 up-to-date
